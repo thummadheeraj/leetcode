@@ -17,4 +17,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0577-employee-bonus](https://github.com/thummadheeraj/leetcode/tree/master/0577-employee-bonus) |
 | [0627-swap-sex-of-employees](https://github.com/thummadheeraj/leetcode/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/thummadheeraj/leetcode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1075-project-employees-i](https://github.com/thummadheeraj/leetcode/tree/master/1075-project-employees-i) |
 <!---LeetCode Topics End-->
